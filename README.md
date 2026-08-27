@@ -18,7 +18,7 @@ Profissional com mais de 4 anos de experiência no setor de operações logísti
 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
 </div> 
 
-- **Linguagens:** Python (foco em automação e análise de dados) e JavaScript (desenvolvimento web e lógica de sistemas).
+- **Linguagens:** Python (foco em automação e análise de dados)
 - **Áreas de Foco:** Lógica de programação, estruturas de dados e desenvolvimento de software.
 
 carlosandrebjr@gmail.com
