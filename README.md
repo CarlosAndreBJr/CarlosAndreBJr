@@ -21,3 +21,4 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.s
 - **Linguagens:** Python (foco em automação e análise de dados) e JavaScript (desenvolvimento web e lógica de sistemas).
 - **Áreas de Foco:** Lógica de programação, estruturas de dados e desenvolvimento de software.
 
+carlosandrebjr@gmail.com
